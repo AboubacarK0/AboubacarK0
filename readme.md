@@ -3,7 +3,8 @@
 ###  Data Analyst en pleine transition vers le Data engineering. 
 Je suis passionné par l'Automatisation & la Transition Numérique à travers l'IA et toutes les nouvelles technologies qui apparaissent tous les jours.
 Je conçois des écosystèmes de données fiables, robustes et sécurisés, avec pour objectif d'automatiser les processus complexes et de transformer la donnée brute en un réel levier de performance.
-**Du chiffre au texte :** Travaillant aussi bien sur les **données tabulaires** que sur les **données textuelles non structurées**, je les façonne pour les transformer en insights clairs, actionnables et immédiatement exploitables.
+**Du chiffre au texte :** Travaillant aussi bien sur les **données tabulaires** que sur les **données textuelles non structurées**, je les façonne pour les transformer en insights clairs, actionnables et immédiatement exploitables.  
+Je monte actuellement en compétence sur l’ingestion des données pour la structuration des pipelines et flux de données. J’intègre également les briques **NLP** et **GenAI** pour exploiter les contenus textuels.
 
 
 ## 🌐 Socials:
